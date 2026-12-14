@@ -50,3 +50,7 @@ footer{display:flex;justify-content:space-between;padding:22px var(--pad);backgr
 @media(max-width:900px){.proj{grid-template-columns:1fr}.col{position:static}.r4{grid-template-columns:repeat(2,1fr)}.row{grid-template-columns:1fr;gap:4px}.top nav a:nth-child(3){display:none}}
 @media(max-width:560px){.r3{grid-template-columns:repeat(2,1fr)}.top nav a:nth-child(2){display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.hero{position:relative;overflow:hidden}
+.hero>*{position:relative;z-index:1}
+.hero>.me{position:absolute;z-index:0;right:clamp(0px,1vw,20px);top:clamp(10px,2vw,40px);width:clamp(340px,44vw,700px);height:auto;pointer-events:none}
+@media(max-width:900px){.hero>.me{position:relative;display:block;width:min(86%,420px);margin:0 0 24px auto;top:auto;right:auto}}
