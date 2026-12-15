@@ -55,6 +55,8 @@ footer{display:flex;justify-content:space-between;padding:22px var(--pad);backgr
 .hero>.me{position:absolute;z-index:0;right:clamp(0px,1vw,20px);top:clamp(10px,2vw,40px);width:clamp(340px,44vw,700px);height:auto;pointer-events:none}
 @media(max-width:700px){.hero>.me{width:58vw;right:-4vw;top:8px}}
 .drive iframe{width:100%;aspect-ratio:9/16;border:0;border-radius:4px;background:#111;display:block}
-.gifs img{aspect-ratio:3/4;object-fit:cover;object-position:top}
+.gal.gifs{display:block;column-count:3;column-gap:clamp(12px,1.6vw,24px)}.gifs figure{break-inside:avoid;margin:0 0 clamp(12px,1.6vw,24px)}.gifs img{aspect-ratio:auto}
 .dk .sk{border-top-color:#4A4944}.dk .sk p:last-child{color:var(--dkm)}.dk .sk h3{color:var(--dkt)}
 .stack .wide1 img{width:100%}
+
+@media(max-width:560px){.gal.gifs{column-count:2}}
