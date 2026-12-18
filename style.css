@@ -80,3 +80,8 @@ html{scroll-padding-top:76px}
 
 .rv,.rv *{text-align:left}.rv{align-items:flex-start}.rv blockquote{align-self:stretch}
 .rv figcaption{align-self:stretch;align-items:flex-start}.rv figcaption span{display:block}.stars{justify-content:flex-start}
+
+.top nav{align-items:center}.top nav a.li{display:inline-flex;line-height:0;margin-left:clamp(0px,.6vw,8px);transition:transform .25s,opacity .2s}.top nav a.li img{width:26px;height:26px;display:block}.top nav a.li:hover{transform:translateY(-2px);opacity:.8}
+.top>a:first-child{white-space:nowrap}
+@media(max-width:560px){.top{gap:10px}.top>a:first-child,.top nav{font-size:12px}.top nav{gap:10px}.top nav a.li{margin-left:0}.top nav a.li img{width:24px;height:24px}}
+@media(max-width:360px){.top>a:first-child{display:none}.top{justify-content:flex-end}}
