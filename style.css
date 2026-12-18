@@ -47,8 +47,8 @@ h1{font-size:clamp(72px,17vw,280px);font-weight:600;letter-spacing:-.045em;line-
 .links{list-style:none;padding:0;margin:64px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0 40px;font-size:15px}
 .links li{border-top:1px solid #4A4944}.links a{display:block;padding:18px 0}.links a:hover{color:var(--acc)}
 footer{display:flex;justify-content:space-between;padding:22px var(--pad);background:var(--dk);color:var(--dkm);border-top:1px solid #4A4944}
-@media(max-width:900px){.proj{grid-template-columns:1fr}.col{position:static}.r4{grid-template-columns:repeat(2,1fr)}.row{grid-template-columns:1fr;gap:4px}}
-@media(max-width:560px){.r3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:900px){.proj{grid-template-columns:1fr}.col{position:static}.r4{grid-template-columns:repeat(2,1fr)}.row{grid-template-columns:1fr;gap:4px}.top nav a:nth-child(3){display:none}}
+@media(max-width:560px){.r3{grid-template-columns:repeat(2,1fr)}.top nav a:nth-child(2){display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .hero{position:relative;overflow:hidden}
 .hero>*{position:relative;z-index:1}
@@ -61,31 +61,6 @@ footer{display:flex;justify-content:space-between;padding:22px var(--pad);backgr
 
 @media(max-width:560px){.gal.gifs{column-count:2}}
 
-/* header: menu, icons, burger */
-.top{overflow:visible}
-.top .menu{display:flex;align-items:center;gap:clamp(14px,2.4vw,34px)}
-.top nav{display:flex;gap:clamp(12px,2.2vw,28px)}
-.top .ico{display:flex;align-items:center;gap:6px;padding-left:clamp(10px,1.6vw,22px);border-left:1px solid #12121233}
-.top .ico a{display:grid;place-items:center;width:34px;height:34px;border:1px solid transparent;border-radius:50%;transition:color .2s,border-color .2s,transform .25s}
-.top .ico a:hover{color:var(--acc);border-color:var(--acc);transform:translateY(-2px)}
-.burger{display:none;background:none;border:0;width:44px;height:44px;padding:0;cursor:pointer;position:relative;color:var(--ink)}
-.burger span{position:absolute;left:11px;right:11px;height:2px;background:currentColor;border-radius:2px;transition:transform .45s cubic-bezier(.77,0,.18,1),opacity .25s,top .45s cubic-bezier(.77,0,.18,1)}
-.burger span:nth-child(1){top:15px}.burger span:nth-child(2){top:21px}.burger span:nth-child(3){top:27px}
-.top.open .burger span:nth-child(1){top:21px;transform:rotate(45deg)}
-.top.open .burger span:nth-child(2){opacity:0;transform:scaleX(.2)}
-.top.open .burger span:nth-child(3){top:21px;transform:rotate(-45deg)}
-@media(max-width:900px){
- .burger{display:block;margin-right:-10px}
- .top .menu{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--paper);border-bottom:1px solid var(--ink);padding:6px var(--pad) 22px;clip-path:inset(0 0 100% 0);visibility:hidden;transition:clip-path .55s cubic-bezier(.77,0,.18,1),visibility 0s .55s}
- .top.open .menu{clip-path:inset(0 0 -2px 0);visibility:visible;transition:clip-path .55s cubic-bezier(.77,0,.18,1),visibility 0s}
- .top nav{flex-direction:column;gap:0}
- .top nav a{font-size:20px;padding:16px 0;border-bottom:1px solid #12121226;opacity:0;transform:translateY(-14px);transition:opacity .4s ease,transform .5s cubic-bezier(.2,.8,.2,1),color .2s}
- .top .ico{padding:18px 0 0;border-left:0;gap:12px}
- .top .ico a{width:46px;height:46px;border-color:#12121233;opacity:0;transform:translateY(-14px)}
- .top.open nav a,.top.open .ico a{opacity:1;transform:none;transition-delay:calc(.12s + var(--i)*.06s)}
- .top.open .ico a:hover{transform:translateY(-2px);transition-delay:0s}
-}
-@media(prefers-reduced-motion:reduce){.top .menu,.top nav a,.top .ico a,.burger span{transition:none!important}}
 /* reviews */
 .reviews{background:var(--paper2);border-top:1px solid var(--ink);padding:clamp(56px,8vw,120px) 0}
 .reviews .wrap{padding:0 var(--pad)}
@@ -98,7 +73,10 @@ footer{display:flex;justify-content:space-between;padding:22px var(--pad);backgr
 .rv figcaption{margin-top:26px;padding-top:18px;border-top:1px solid #12121233;display:flex;flex-direction:column;gap:4px}
 .rv figcaption b{font-size:17px;font-weight:600}
 .rv figcaption span{font-size:12px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
-@media(max-width:900px){.rvs{grid-template-columns:1fr}}
+@media(max-width:640px){.rvs{grid-template-columns:1fr}}
 html{scroll-padding-top:76px}
 /* hero parallax */
 [data-px]{will-change:transform}
+
+.rv,.rv *{text-align:left}.rv{align-items:flex-start}.rv blockquote{align-self:stretch}
+.rv figcaption{align-self:stretch;align-items:flex-start}.rv figcaption span{display:block}.stars{justify-content:flex-start}
