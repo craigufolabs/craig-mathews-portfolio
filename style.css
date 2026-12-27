@@ -92,3 +92,4 @@ html{scroll-padding-top:76px}
 .hero.dk .stats{border-top-color:#4A4944}
 .hero.dk .btn:hover{background:var(--dkt);color:var(--dk);border-color:var(--dkt)}
 .hero.dk .btn.ghost:hover{background:var(--acc);color:var(--dk);border-color:var(--acc)}
+.hero.dk .stats dd{color:#fff}
