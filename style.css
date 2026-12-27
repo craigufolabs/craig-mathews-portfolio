@@ -94,7 +94,4 @@ html{scroll-padding-top:76px}
 .hero.dk .btn.ghost:hover{background:var(--acc);color:var(--dk);border-color:var(--acc)}
 .hero.dk .stats dd{color:#fff}
 
-/* hero background: grainy ember gradient behind the name, dark under the text */
-.hero.dk{background:url(assets/hero_bg.jpg) center/cover no-repeat,var(--dk)}
-@media(max-width:700px){.hero.dk{background:url(assets/hero_bg_m.jpg) center top/cover no-repeat,var(--dk)}}
 .hero.dk .lab{color:var(--dkt)}
