@@ -11,7 +11,7 @@ section{padding:clamp(56px,9vw,130px) 0}
 .lab{color:var(--mute);margin:0 0 20px}
 h1{font-size:clamp(72px,17vw,280px);font-weight:600;letter-spacing:-.045em;line-height:.88;margin:0}
 .dot{color:var(--acc)}
-.role{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:clamp(30px,4vw,64px);line-height:1.1;margin:clamp(24px,3vw,44px) 0 0}
+.role{font-family:'Instrument Serif',Georgia,serif;font-style:normal;font-size:clamp(30px,4vw,64px);line-height:1.1;margin:clamp(24px,3vw,44px) 0 0}
 .lede{max-width:760px;color:var(--mute);font-size:clamp(18px,1.6vw,24px);margin:24px 0 0}
 .btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
 .btn{display:inline-block;padding:16px 34px;border-radius:999px;background:var(--acc);color:var(--ink);font-weight:600;font-size:18px;border:1px solid var(--acc);transition:.2s}
