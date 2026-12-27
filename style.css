@@ -94,6 +94,7 @@ html{scroll-padding-top:76px}
 .hero.dk .btn.ghost:hover{background:var(--acc);color:var(--dk);border-color:var(--acc)}
 .hero.dk .stats dd{color:#fff}
 
-/* hero background: grainy ember gradient, kept dark behind the text */
-.hero.dk{background:linear-gradient(90deg,rgba(15,15,14,.78) 0%,rgba(15,15,14,.35) 45%,rgba(15,15,14,0) 70%),linear-gradient(0deg,rgba(15,15,14,.85) 0%,rgba(15,15,14,0) 38%),url(assets/hero_bg.jpg) center/cover no-repeat,var(--dk)}
-@media(max-width:700px){.hero.dk{background:linear-gradient(0deg,rgba(15,15,14,.92) 0%,rgba(15,15,14,.7) 45%,rgba(15,15,14,0) 70%),linear-gradient(100deg,rgba(15,15,14,.78) 0%,rgba(15,15,14,.5) 45%,rgba(15,15,14,.05) 85%),url(assets/hero_bg_m.jpg) center top/cover no-repeat,var(--dk)}.hero.dk .lab{color:var(--dkt)}}
+/* hero background: grainy ember gradient behind the name, dark under the text */
+.hero.dk{background:url(assets/hero_bg.jpg) center/cover no-repeat,var(--dk)}
+@media(max-width:700px){.hero.dk{background:url(assets/hero_bg_m.jpg) center top/cover no-repeat,var(--dk)}}
+.hero.dk .lab{color:var(--dkt)}
