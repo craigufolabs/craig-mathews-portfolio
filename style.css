@@ -101,3 +101,7 @@ html{scroll-padding-top:76px}
 @media(max-width:700px){.hero.dk{background:linear-gradient(0deg,rgba(4,4,4,.85) 0%,rgba(4,4,4,.5) 50%,rgba(4,4,4,.2) 100%),url(assets/hero_bg_m.jpg) center top/cover no-repeat,var(--dk)}}
 
 .hero.dk{background-color:#050505}
+/* grainy greyscale backgrounds for the other dark sections */
+#skills.dk{background:linear-gradient(rgba(4,4,4,.5),rgba(4,4,4,.5)),url(assets/hero_bg.jpg) center 35%/cover no-repeat,#050505}
+#contact.dk{background:linear-gradient(rgba(4,4,4,.5),rgba(4,4,4,.5)),url(assets/dark_bg2.jpg) center/cover no-repeat,#050505}
+footer{background:#050505}
