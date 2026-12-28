@@ -97,5 +97,7 @@ html{scroll-padding-top:76px}
 .hero.dk .lab{color:var(--dkt)}
 .hero.dk .lab{color:var(--acc)}
 /* hero background image with a dark scrim so text stays readable */
-.hero.dk{background:linear-gradient(90deg,rgba(15,15,14,.5) 0%,rgba(15,15,14,.36) 55%,rgba(15,15,14,.15) 100%),linear-gradient(0deg,rgba(15,15,14,.7) 0%,rgba(15,15,14,0) 40%),url(assets/hero_bg.jpg) center/cover no-repeat,var(--dk)}
-@media(max-width:700px){.hero.dk{background:linear-gradient(0deg,rgba(15,15,14,.85) 0%,rgba(15,15,14,.5) 50%,rgba(15,15,14,.2) 100%),url(assets/hero_bg_m.jpg) center top/cover no-repeat,var(--dk)}}
+.hero.dk{background:linear-gradient(90deg,rgba(4,4,4,.5) 0%,rgba(4,4,4,.36) 55%,rgba(4,4,4,.15) 100%),linear-gradient(0deg,rgba(4,4,4,.7) 0%,rgba(4,4,4,0) 40%),url(assets/hero_bg.jpg) center/cover no-repeat,var(--dk)}
+@media(max-width:700px){.hero.dk{background:linear-gradient(0deg,rgba(4,4,4,.85) 0%,rgba(4,4,4,.5) 50%,rgba(4,4,4,.2) 100%),url(assets/hero_bg_m.jpg) center top/cover no-repeat,var(--dk)}}
+
+.hero.dk{background-color:#050505}
